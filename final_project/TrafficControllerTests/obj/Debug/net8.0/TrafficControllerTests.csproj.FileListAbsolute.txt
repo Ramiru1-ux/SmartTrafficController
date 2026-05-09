@@ -1,0 +1,935 @@
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\.msCoverageSourceRootsMapping_TrafficControllerTests
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\CoverletSourceRootsMapping_TrafficControllerTests
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\testhost.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\testhost.exe
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\NUnit3.TestAdapter.pdb
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\nunit.engine.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\nunit.engine.api.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\nunit.engine.core.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\testcentric.engine.metadata.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\NUnit3.TestAdapter.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\TrafficControllerTests.deps.json
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\TrafficControllerTests.runtimeconfig.json
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\TrafficControllerTests.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\TrafficControllerTests.pdb
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\Castle.Core.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.ApplicationInsights.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.VisualStudio.CodeCoverage.Shim.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.Testing.Extensions.Telemetry.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.Testing.Extensions.TrxReport.Abstractions.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.Testing.Extensions.VSTestBridge.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.Testing.Platform.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.Testing.Extensions.MSBuild.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.TestPlatform.AdapterUtilities.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.TestPlatform.CoreUtilities.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.TestPlatform.PlatformAbstractions.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.TestPlatform.CommunicationUtilities.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.TestPlatform.CrossPlatEngine.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.TestPlatform.Utilities.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.Common.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\NSubstitute.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\nunit.framework.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\nunit.framework.legacy.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\System.Text.Json.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Diagnostics.EventLog.Messages.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Diagnostics.EventLog.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\SmartTrafficController.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\bin\Debug\net8.0\SmartTrafficController.pdb
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.csproj.AssemblyReference.cache
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.gentestingplatformentrypointinputcache.cache
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.genautoregisteredextensionsinputcache.cache
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.AssemblyInfoInputs.cache
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.AssemblyInfo.cs
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.csproj.CoreCompileInputs.cache
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficC.31263AF2.Up2Date
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\obj\Debug\net8.0\refint\TrafficControllerTests.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.pdb
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.genruntimeconfig.cache
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController_Solution_v3 (1)\final_project\TrafficControllerTests\obj\Debug\net8.0\ref\TrafficControllerTests.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\.msCoverageSourceRootsMapping_TrafficControllerTests
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\CoverletSourceRootsMapping_TrafficControllerTests
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\testhost.exe
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\testhost.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\NUnit3.TestAdapter.pdb
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\nunit.engine.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\nunit.engine.api.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\nunit.engine.core.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\testcentric.engine.metadata.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\NUnit3.TestAdapter.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\TrafficControllerTests.deps.json
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\TrafficControllerTests.runtimeconfig.json
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\TrafficControllerTests.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\TrafficControllerTests.pdb
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Castle.Core.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.ApplicationInsights.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.VisualStudio.CodeCoverage.Shim.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.Testing.Extensions.Telemetry.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.Testing.Extensions.TrxReport.Abstractions.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.Testing.Extensions.VSTestBridge.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.Testing.Platform.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.Testing.Extensions.MSBuild.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.TestPlatform.AdapterUtilities.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.TestPlatform.CoreUtilities.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.TestPlatform.PlatformAbstractions.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.TestPlatform.CommunicationUtilities.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.TestPlatform.CrossPlatEngine.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.TestPlatform.Utilities.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.Common.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\NSubstitute.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\nunit.framework.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\nunit.framework.legacy.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\System.Text.Json.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Diagnostics.EventLog.Messages.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Diagnostics.EventLog.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\SmartTrafficController.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\SmartTrafficController.pdb
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.csproj.AssemblyReference.cache
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.gentestingplatformentrypointinputcache.cache
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.genautoregisteredextensionsinputcache.cache
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.AssemblyInfoInputs.cache
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.AssemblyInfo.cs
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.csproj.CoreCompileInputs.cache
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficC.31263AF2.Up2Date
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\refint\TrafficControllerTests.dll
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.pdb
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.genruntimeconfig.cache
+C:\Users\ramir\OneDrive\Pictures\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\ref\TrafficControllerTests.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\.msCoverageSourceRootsMapping_TrafficControllerTests
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\CoverletSourceRootsMapping_TrafficControllerTests
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\testhost.exe
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\testhost.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\NUnit3.TestAdapter.pdb
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\nunit.engine.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\nunit.engine.api.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\nunit.engine.core.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\testcentric.engine.metadata.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\NUnit3.TestAdapter.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\TrafficControllerTests.deps.json
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\TrafficControllerTests.runtimeconfig.json
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\TrafficControllerTests.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\TrafficControllerTests.pdb
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Castle.Core.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.ApplicationInsights.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.VisualStudio.CodeCoverage.Shim.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.Testing.Extensions.Telemetry.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.Testing.Extensions.TrxReport.Abstractions.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.Testing.Extensions.VSTestBridge.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.Testing.Platform.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.Testing.Extensions.MSBuild.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.TestPlatform.AdapterUtilities.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.TestPlatform.CoreUtilities.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.TestPlatform.PlatformAbstractions.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.TestPlatform.CommunicationUtilities.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.TestPlatform.CrossPlatEngine.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.TestPlatform.Utilities.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.Common.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\NSubstitute.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\nunit.framework.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\nunit.framework.legacy.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\System.Text.Json.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Diagnostics.EventLog.Messages.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Diagnostics.EventLog.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\SmartTrafficController.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\SmartTrafficController.pdb
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.csproj.AssemblyReference.cache
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.gentestingplatformentrypointinputcache.cache
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.genautoregisteredextensionsinputcache.cache
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.AssemblyInfoInputs.cache
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.AssemblyInfo.cs
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.csproj.CoreCompileInputs.cache
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficC.31263AF2.Up2Date
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\refint\TrafficControllerTests.dll
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.pdb
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.genruntimeconfig.cache
+C:\Users\ramir\OneDrive\Pictures\G21328034\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\ref\TrafficControllerTests.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\.msCoverageSourceRootsMapping_TrafficControllerTests
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\CoverletSourceRootsMapping_TrafficControllerTests
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\testhost.exe
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\testhost.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\NUnit3.TestAdapter.pdb
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\nunit.engine.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\nunit.engine.api.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\nunit.engine.core.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\testcentric.engine.metadata.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\NUnit3.TestAdapter.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\TrafficControllerTests.deps.json
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\TrafficControllerTests.runtimeconfig.json
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\TrafficControllerTests.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\TrafficControllerTests.pdb
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Castle.Core.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.ApplicationInsights.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.VisualStudio.CodeCoverage.Shim.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.Testing.Extensions.Telemetry.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.Testing.Extensions.TrxReport.Abstractions.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.Testing.Extensions.VSTestBridge.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.Testing.Platform.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.Testing.Extensions.MSBuild.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.TestPlatform.AdapterUtilities.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.TestPlatform.CoreUtilities.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.TestPlatform.PlatformAbstractions.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.TestPlatform.CommunicationUtilities.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.TestPlatform.CrossPlatEngine.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.TestPlatform.Utilities.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.Common.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\NSubstitute.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\nunit.framework.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\nunit.framework.legacy.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\System.Text.Json.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.Testing.Platform.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Diagnostics.EventLog.Messages.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Diagnostics.EventLog.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\SmartTrafficController.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\SmartTrafficController.pdb
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.csproj.AssemblyReference.cache
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.gentestingplatformentrypointinputcache.cache
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.genautoregisteredextensionsinputcache.cache
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.AssemblyInfoInputs.cache
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.AssemblyInfo.cs
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.csproj.CoreCompileInputs.cache
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficC.31263AF2.Up2Date
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\refint\TrafficControllerTests.dll
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.pdb
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.genruntimeconfig.cache
+C:\Users\ramir\OneDrive\Pictures\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\ref\TrafficControllerTests.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\.msCoverageSourceRootsMapping_TrafficControllerTests
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\CoverletSourceRootsMapping_TrafficControllerTests
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\testhost.exe
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\testhost.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\NUnit3.TestAdapter.pdb
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\nunit.engine.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\nunit.engine.api.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\nunit.engine.core.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\testcentric.engine.metadata.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\NUnit3.TestAdapter.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\TrafficControllerTests.deps.json
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\TrafficControllerTests.runtimeconfig.json
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\TrafficControllerTests.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\TrafficControllerTests.pdb
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Castle.Core.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.ApplicationInsights.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.VisualStudio.CodeCoverage.Shim.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.Testing.Extensions.Telemetry.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.Testing.Extensions.TrxReport.Abstractions.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.Testing.Extensions.VSTestBridge.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.Testing.Platform.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.Testing.Extensions.MSBuild.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.TestPlatform.AdapterUtilities.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.TestPlatform.CoreUtilities.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.TestPlatform.PlatformAbstractions.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.TestPlatform.CommunicationUtilities.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.TestPlatform.CrossPlatEngine.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.TestPlatform.Utilities.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.Common.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\Newtonsoft.Json.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\NSubstitute.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\nunit.framework.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\nunit.framework.legacy.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\System.IO.Pipelines.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\System.Text.Json.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.Testing.Extensions.Telemetry.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.Testing.Extensions.Telemetry.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.Testing.Extensions.Telemetry.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.Testing.Extensions.Telemetry.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.Testing.Extensions.Telemetry.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.Testing.Extensions.Telemetry.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.Testing.Extensions.Telemetry.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.Testing.Extensions.Telemetry.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.Testing.Extensions.Telemetry.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.Testing.Extensions.Telemetry.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.Testing.Extensions.Telemetry.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.Testing.Extensions.Telemetry.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.Testing.Extensions.Telemetry.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.Testing.Platform.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.Testing.Platform.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.Testing.Platform.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.Testing.Platform.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.Testing.Platform.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.Testing.Platform.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.Testing.Platform.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.Testing.Platform.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.Testing.Platform.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.Testing.Platform.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.Testing.Platform.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.Testing.Platform.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.Testing.Platform.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.Testing.Extensions.MSBuild.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.Testing.Extensions.MSBuild.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.Testing.Extensions.MSBuild.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.Testing.Extensions.MSBuild.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.Testing.Extensions.MSBuild.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.Testing.Extensions.MSBuild.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.Testing.Extensions.MSBuild.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.Testing.Extensions.MSBuild.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.Testing.Extensions.MSBuild.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.Testing.Extensions.MSBuild.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.Testing.Extensions.MSBuild.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.Testing.Extensions.MSBuild.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.Testing.Extensions.MSBuild.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Diagnostics.EventLog.Messages.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Diagnostics.EventLog.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\SmartTrafficController.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\bin\Debug\net8.0\SmartTrafficController.pdb
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.csproj.AssemblyReference.cache
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.GeneratedMSBuildEditorConfig.editorconfig
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.gentestingplatformentrypointinputcache.cache
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.genautoregisteredextensionsinputcache.cache
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.AssemblyInfoInputs.cache
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.AssemblyInfo.cs
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.csproj.CoreCompileInputs.cache
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficC.31263AF2.Up2Date
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\refint\TrafficControllerTests.dll
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.pdb
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\TrafficControllerTests.genruntimeconfig.cache
+E:\CO2401_Assignment_G21328034_Ramiru_Dileeshaka\SmartTrafficController\final_project\TrafficControllerTests\obj\Debug\net8.0\ref\TrafficControllerTests.dll
